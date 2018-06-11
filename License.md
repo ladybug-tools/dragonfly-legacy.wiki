@@ -1,6 +1,6 @@
-License
+Dragonfly: A Plugin for Climate Data Generation (GPL)
 ========================================
-Dragonfly: A Plugin for Climate Data Generation (GPL) started by Chris Mackey
+Started by Chris Mackey
 
 Copyright, 2018 Ladybug Tools
 
