@@ -16,7 +16,7 @@ This type of workflow is recommended in the following cases:
 ![](https://github.com/chriswmackey/hydra_2/raw/master/Urban_Weather_From_Buildibg_Footprints/Urban_Weather_From_Buildibg_Footprints_Rhino.png)](http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Urban_Weather_From_Buildibg_Footprints)
 This workflow takes building footprints as Rhino surface.  It also requires an average number of stories for the buildings in order to derive all of the properties needed to model urban heat island.
 This type of workflow is recommended in the following cases:
-* Urban areas with a large number of buildings.
+* Urban areas with a large number of smaller buildings.
 * Urban areas where building geometry can be well-approximated with extrusions.
 * Situations where available urban building data is only 2-D.
 
