@@ -24,7 +24,7 @@ This type of workflow is recommended in the following cases:
 ## Workflow 3 - Parameters
 [**SEE AN EXAMPLE FILE**
 ![](https://github.com/chriswmackey/hydra_2/raw/master/Urban_Weather_From_Parameters/Urban_Weather_From_Parameters_Closeup.png)](http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Urban_Weather_From_Parameters)
-This workflow takes no geometry but requires several numerical parameters to define the city in enough detail for the urban weather generator.
+This workflow takes no geometry but requires several numerical parameters to define the city in sufficient detail.
 This type of workflow is recommended in the following cases:
-* Cases where little-to-no geometry data exists (such as very early stages of design before massing).
+* Cases where little-to-no geometry data exists (such as very early stages of urban planning before massing).
 * Sensitivity studies where one is trying to understand the relative importance of different urban properties by running many combinations of parameters.
