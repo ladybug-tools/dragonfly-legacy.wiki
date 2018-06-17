@@ -10,6 +10,7 @@ This type of workflow is recommended in the following cases:
 * Urban areas where building geometry differs significantly from simple extrusions.
 * Situations where the highest level of control over input to the UWG is required (such as validation studies).
 
+
 ## Workflow 2 - Building Footprints
 [**SEE AN EXAMPLE FILE**
 ![](https://github.com/chriswmackey/hydra_2/raw/master/Urban_Weather_From_Buildibg_Footprints/Urban_Weather_From_Buildibg_Footprints_Rhino.png)](http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Urban_Weather_From_Buildibg_Footprints)
@@ -18,6 +19,7 @@ This type of workflow is recommended in the following cases:
 * Urban areas with a large number of buildings.
 * Urban areas where building geometry can be well-approximated with extrusions.
 * Situations where available urban building data is only 2-D.
+
 
 ## Workflow 3 - Parameters
 [**SEE AN EXAMPLE FILE**
