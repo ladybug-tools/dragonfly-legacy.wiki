@@ -6,7 +6,7 @@ There are 3 ways of inputting the properties of an urban area that are needed fo
 ![](https://github.com/chriswmackey/hydra_2/raw/master/Urban_Weather_Generator_Workflow/Urban_Weather_Generator_Workflow_Rhino.png)](http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Urban_Weather_Generator_Workflow)
 This workflow takes fully-detailed urban geometry in the form of closed building solids.  It can also take detailed tree and grass surfaces.
 This type of workflow is recommended in the following cases:
-* Urban areas with a smaller number of large, tall buildings.
+* Urban areas where clean 3-D geometry is available (or there is a smaller number of large, tall buildings that can be cleaned easily).
 * Urban areas where building geometry differs significantly from simple extrusions.
 * Situations where the highest level of control over input to the UWG is required (such as validation studies).
 
