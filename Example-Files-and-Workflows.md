@@ -2,7 +2,7 @@
 There are 3 ways of inputting the properties of an urban area that are needed for simulation of urban heat island with the Urban Weather Generator (UWG).
 
 ## Workflow 1 - Building Solids
-[**See an example file using this workflow**](https://github.com/chriswmackey/hydra_2/tree/master/Urban_Weather_Generator_Workflow)
+[**SEE AN EXAMPLE FILE**](http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Urban_Weather_Generator_Workflow&slide=0&scale=1&offset=0,0)
 ![](https://github.com/chriswmackey/hydra_2/raw/master/Urban_Weather_Generator_Workflow/Urban_Weather_Generator_Workflow_Rhino.png)
 This workflow takes fully-detailed urban geometry in the form of closed building solids.  It can also take detailed tree and grass surfaces.
 This type of workflow is recommended in the following cases:
