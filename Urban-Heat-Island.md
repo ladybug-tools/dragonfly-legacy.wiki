@@ -9,4 +9,4 @@ Rural and urban dry bulb temperatures over an entire month of July in Miami:
 ![](https://github.com/chriswmackey/hydra_2/raw/master/Urban_Weather_Generator_Workflow/UrbanRuralComaprison.png)
 
 
-Dragonfly and its underlying engine, the Urban Weather Generator, help model this phenomena by warping rural EPW weather files to reflect urban conditions, given inputs of urban properties.
+Dragonfly and its underlying engine, the [Urban Weather Generator](https://github.com/ladybug-tools/urbanWeatherGen), help model this phenomena by warping rural EPW weather files to reflect urban conditions, given inputs of urban properties.
